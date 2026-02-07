@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Chat App</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.socket.io/4.0.0/socket.io.min.js"></script>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Welcome to Chat</h2>
+
+        <div id="login">
+            <input id="username" placeholder="Enter username">
+            <button onclick="startChat()">Start Chat</button>
+        </div>
+
+        <div id="chatSection" style="display:none;">
+            <div id="chatBox"></div>
+
+            <input id="message" placeholder="Type message">
+            <button onclick="sendMessage()">Send</button>
+        </div>
+
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+
+</html>
